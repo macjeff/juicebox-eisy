@@ -1,0 +1,581 @@
+{
+  "editors": [
+    {
+      "id": "jb_state",
+      "ranges": [
+        {
+          "uom": "25",
+          "subset": "0,1,2,5",
+          "names": {
+            "0": "Unplugged",
+            "1": "Plugged In",
+            "2": "Charging",
+            "5": "Error"
+          }
+        }
+      ]
+    },
+    {
+      "id": "jb_vstate",
+      "ranges": [
+        {
+          "uom": "25",
+          "subset": "0,1,2,5",
+          "names": {
+            "0": "Unplugged",
+            "1": "Not Charging",
+            "2": "Charging",
+            "5": "Error"
+          }
+        }
+      ]
+    },
+    {
+      "id": "jb_online",
+      "ranges": [
+        {
+          "uom": "2",
+          "subset": "0,1",
+          "names": {
+            "0": "Offline",
+            "1": "Online"
+          }
+        }
+      ]
+    },
+    {
+      "id": "jb_allowed",
+      "ranges": [
+        {
+          "uom": "2",
+          "subset": "0,1",
+          "names": {
+            "0": "Stopped",
+            "1": "Allowed"
+          }
+        }
+      ]
+    },
+    {
+      "id": "jb_yesno",
+      "ranges": [
+        {
+          "uom": "2",
+          "subset": "0,1",
+          "names": {
+            "0": "No",
+            "1": "Yes"
+          }
+        }
+      ]
+    },
+    {
+      "id": "jb_count",
+      "ranges": [
+        {
+          "uom": "56",
+          "min": 0,
+          "max": 100000,
+          "step": 1,
+          "prec": 0
+        }
+      ]
+    },
+    {
+      "id": "jb_amps",
+      "ranges": [
+        {
+          "uom": "1",
+          "min": 0,
+          "max": 80,
+          "step": 0.1,
+          "prec": 1
+        }
+      ]
+    },
+    {
+      "id": "jb_volts",
+      "ranges": [
+        {
+          "uom": "72",
+          "min": 0,
+          "max": 300,
+          "step": 0.1,
+          "prec": 1
+        }
+      ]
+    },
+    {
+      "id": "jb_watts",
+      "ranges": [
+        {
+          "uom": "73",
+          "min": 0,
+          "max": 20000,
+          "step": 1,
+          "prec": 0
+        }
+      ]
+    },
+    {
+      "id": "jb_kwh2",
+      "ranges": [
+        {
+          "uom": "33",
+          "min": 0,
+          "max": 100000,
+          "step": 0.01,
+          "prec": 2
+        }
+      ]
+    },
+    {
+      "id": "jb_kwh1",
+      "ranges": [
+        {
+          "uom": "33",
+          "min": 0,
+          "max": 10000000,
+          "step": 0.1,
+          "prec": 1
+        }
+      ]
+    },
+    {
+      "id": "jb_tempf",
+      "ranges": [
+        {
+          "uom": "17",
+          "min": -40,
+          "max": 300,
+          "step": 0.1,
+          "prec": 1
+        }
+      ]
+    },
+    {
+      "id": "jb_hz",
+      "ranges": [
+        {
+          "uom": "90",
+          "min": 0,
+          "max": 100,
+          "step": 0.01,
+          "prec": 2
+        }
+      ]
+    },
+    {
+      "id": "jb_limit",
+      "ranges": [
+        {
+          "uom": "1",
+          "min": 0,
+          "max": 40,
+          "step": 1,
+          "prec": 0
+        }
+      ]
+    },
+    {
+      "id": "jb_setlimit",
+      "ranges": [
+        {
+          "uom": "1",
+          "min": 6,
+          "max": 40,
+          "step": 1,
+          "prec": 0
+        }
+      ]
+    },
+    {
+      "id": "jb_redirect",
+      "ranges": [
+        {
+          "uom": "25",
+          "subset": "0,1,2,3",
+          "names": {
+            "0": "Unknown",
+            "1": "Sending To eisy",
+            "2": "Sending Elsewhere",
+            "3": "No Stream"
+          }
+        }
+      ]
+    },
+    {
+      "id": "jb_link",
+      "ranges": [
+        {
+          "uom": "25",
+          "subset": "0,1,2,3",
+          "names": {
+            "0": "OK",
+            "1": "Reconnecting",
+            "2": "Unreachable",
+            "3": "Not Sending"
+          }
+        }
+      ]
+    },
+    {
+      "id": "jb_result",
+      "ranges": [
+        {
+          "uom": "25",
+          "subset": "0,1,2,3,4,5,6",
+          "names": {
+            "0": "None Yet",
+            "1": "Charging",
+            "2": "Complete",
+            "3": "Stopped By Command",
+            "4": "Charger Error",
+            "5": "Unplugged Early",
+            "6": "Ended Early"
+          }
+        }
+      ]
+    },
+    {
+      "id": "jb_minutes",
+      "ranges": [
+        {
+          "uom": "45",
+          "min": 0,
+          "max": 100000,
+          "step": 1,
+          "prec": 0
+        }
+      ]
+    },
+    {
+      "id": "jb_pct",
+      "ranges": [
+        {
+          "uom": "51",
+          "min": 0,
+          "max": 300,
+          "step": 1,
+          "prec": 0
+        }
+      ]
+    },
+    {
+      "id": "ED_CONTROLLER_ST",
+      "ranges": [
+        {
+          "subset": "0,1",
+          "uom": "25",
+          "names": {
+            "0": "Not Connected",
+            "1": "Connected"
+          }
+        }
+      ]
+    }
+  ],
+  "nodedefs": [
+    {
+      "id": "controller",
+      "name": "Juicebox",
+      "icon": "GenericCtl",
+      "properties": [
+        {
+          "id": "ST",
+          "name": "Status",
+          "editor": "ED_CONTROLLER_ST"
+        }
+      ],
+      "cmds": {
+        "sends": [],
+        "accepts": []
+      },
+      "links": {
+        "ctl": [],
+        "rsp": []
+      }
+    },
+    {
+      "id": "juicebox",
+      "name": "JuiceBox 40",
+      "icon": "Electricity",
+      "properties": [
+        {
+          "id": "ST",
+          "name": "Charge State",
+          "editor": "jb_state"
+        },
+        {
+          "id": "ONLINE",
+          "name": "Charger Online",
+          "editor": "jb_online"
+        },
+        {
+          "id": "ALLOWED",
+          "name": "Charging Allowed",
+          "editor": "jb_allowed"
+        },
+        {
+          "id": "PLUGGED_IN",
+          "name": "Car Plugged In",
+          "editor": "jb_yesno"
+        },
+        {
+          "id": "CHARGING",
+          "name": "Charging Now",
+          "editor": "jb_yesno"
+        },
+        {
+          "id": "FAULT",
+          "name": "Charger Error",
+          "editor": "jb_yesno"
+        },
+        {
+          "id": "STATUS_CODE",
+          "name": "Status Code",
+          "editor": "jb_count"
+        },
+        {
+          "id": "POWER_EVENT",
+          "name": "Power Event",
+          "editor": "jb_yesno"
+        },
+        {
+          "id": "LOW_VOLT",
+          "name": "Low Voltage",
+          "editor": "jb_yesno"
+        },
+        {
+          "id": "MIN_VOLT",
+          "name": "Lowest Voltage Today",
+          "editor": "jb_volts"
+        },
+        {
+          "id": "RESTARTS",
+          "name": "Restarts Today",
+          "editor": "jb_count"
+        },
+        {
+          "id": "CC",
+          "name": "Charging Current",
+          "editor": "jb_amps"
+        },
+        {
+          "id": "CV",
+          "name": "Line Voltage",
+          "editor": "jb_volts"
+        },
+        {
+          "id": "CPW",
+          "name": "Charging Power",
+          "editor": "jb_watts"
+        },
+        {
+          "id": "SESSION_KWH",
+          "name": "Session Energy",
+          "editor": "jb_kwh2"
+        },
+        {
+          "id": "TPW",
+          "name": "Lifetime Energy",
+          "editor": "jb_kwh1"
+        },
+        {
+          "id": "CLITEMP",
+          "name": "Charger Temperature",
+          "editor": "jb_tempf"
+        },
+        {
+          "id": "FREQ",
+          "name": "Line Frequency",
+          "editor": "jb_hz"
+        },
+        {
+          "id": "LIMIT_ON",
+          "name": "Online Limit",
+          "editor": "jb_limit"
+        },
+        {
+          "id": "LIMIT_OFF",
+          "name": "Offline Limit",
+          "editor": "jb_limit"
+        },
+        {
+          "id": "RATED_AMPS",
+          "name": "Rated Current",
+          "editor": "jb_limit"
+        },
+        {
+          "id": "CHG_ON",
+          "name": "Charger Online Limit",
+          "editor": "jb_limit"
+        },
+        {
+          "id": "CHG_OFF",
+          "name": "Charger Offline Limit",
+          "editor": "jb_limit"
+        },
+        {
+          "id": "REDIRECT",
+          "name": "Data Stream Target",
+          "editor": "jb_redirect"
+        },
+        {
+          "id": "LINK",
+          "name": "Charger Link",
+          "editor": "jb_link"
+        },
+        {
+          "id": "RECONN",
+          "name": "Auto Reconnects",
+          "editor": "jb_count"
+        }
+      ],
+      "cmds": {
+        "sends": [],
+        "accepts": [
+          {
+            "id": "START",
+            "name": "Start Charging",
+            "native": "false"
+          },
+          {
+            "id": "STOP",
+            "name": "Stop Charging",
+            "native": "false"
+          },
+          {
+            "id": "SETLIMIT",
+            "name": "Set Charge Limit",
+            "native": "false",
+            "parameters": [
+              {
+                "id": "",
+                "name": "Amps",
+                "editor": "jb_setlimit",
+                "optional": false,
+                "init": "LIMIT_ON"
+              }
+            ]
+          },
+          {
+            "id": "CLEAREVENT",
+            "name": "Clear Power Event",
+            "native": "false"
+          },
+          {
+            "id": "RECONNECT",
+            "name": "Reconnect Now",
+            "native": "false"
+          },
+          {
+            "id": "REPOINT",
+            "name": "Send Data To eisy",
+            "native": "false"
+          },
+          {
+            "id": "RESTORECLOUD",
+            "name": "Send Data To Cloud",
+            "native": "false"
+          }
+        ]
+      },
+      "links": {
+        "ctl": [],
+        "rsp": []
+      }
+    },
+    {
+      "id": "vehicle",
+      "name": "Vehicle",
+      "icon": "Sensor",
+      "properties": [
+        {
+          "id": "ST",
+          "name": "Status",
+          "editor": "jb_vstate"
+        },
+        {
+          "id": "PLUGGED",
+          "name": "Plugged In",
+          "editor": "jb_yesno"
+        },
+        {
+          "id": "CHARGING",
+          "name": "Charging Now",
+          "editor": "jb_yesno"
+        },
+        {
+          "id": "RESULT",
+          "name": "Charge Result",
+          "editor": "jb_result"
+        },
+        {
+          "id": "LAST_KWH",
+          "name": "Last Charge Energy",
+          "editor": "jb_kwh2"
+        },
+        {
+          "id": "LAST_MIN",
+          "name": "Last Charge Minutes",
+          "editor": "jb_minutes"
+        },
+        {
+          "id": "END_AMPS",
+          "name": "Current At End",
+          "editor": "jb_amps"
+        },
+        {
+          "id": "REF_KWH",
+          "name": "Full Charge Reference",
+          "editor": "jb_kwh2"
+        },
+        {
+          "id": "PCT_REF",
+          "name": "Last Charge Vs Reference",
+          "editor": "jb_pct"
+        },
+        {
+          "id": "CHG12",
+          "name": "Charged In Last 12 Hours",
+          "editor": "jb_yesno"
+        },
+        {
+          "id": "PLUG_MIN",
+          "name": "Minutes Since Plugged In",
+          "editor": "jb_minutes"
+        },
+        {
+          "id": "END_MIN",
+          "name": "Minutes Since Charge Ended",
+          "editor": "jb_minutes"
+        },
+        {
+          "id": "LAST_START",
+          "name": "Last Charge Started (HHMM)",
+          "editor": "jb_count"
+        },
+        {
+          "id": "LAST_END",
+          "name": "Last Charge Ended (HHMM)",
+          "editor": "jb_count"
+        }
+      ],
+      "cmds": {
+        "sends": [],
+        "accepts": [
+          {
+            "id": "MARKFULL",
+            "name": "Mark Last Charge As Full",
+            "native": "false"
+          }
+        ]
+      },
+      "links": {
+        "ctl": [],
+        "rsp": []
+      }
+    }
+  ]
+}
